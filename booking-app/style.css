@@ -1,0 +1,21 @@
+body { font-family: Arial, sans-serif; background:#f9f9f9; }
+.calendar-container { width: 95%; max-width: 900px; margin: 20px auto; }
+.calendar-header { text-align:center; margin-bottom:10px; }
+.calendar-header button { margin: 0 5px; padding:5px 10px; cursor:pointer; }
+.calendar-table { width: 100%; border-collapse: collapse; }
+.calendar-table th, .calendar-table td { border: 1px solid #ccc; width:14.28%; height:80px; text-align:right; vertical-align:top; padding:5px; cursor:pointer; }
+.other-month { color:#aaa; }
+.today { border: 2px solid #f00; }
+.selected { outline:2px solid #000; }
+.booked-blue { background:#a3c4f3; }
+.booked-green { background:#a3f3a3; }
+
+.panel { position: fixed; top:10%; left:50%; transform:translateX(-50%); background:#fff; border:1px solid #ccc; padding:20px; width:300px; box-shadow:0 0 10px rgba(0,0,0,0.3); z-index:10; }
+.hidden { display:none; }
+label { display:block; margin-top:10px; }
+input, select { width:100%; padding:5px; margin-top:5px; box-sizing:border-box; }
+.actions { margin-top:15px; text-align:center; }
+button.primary { background:#007bff; color:#fff; border:none; padding:5px 10px; margin:3px; cursor:pointer; }
+button.danger { background:#dc3545; color:#fff; border:none; padding:5px 10px; margin:3px; cursor:pointer; }
+button.muted { background:#6c757d; color:#fff; border:none; padding:5px 10px; margin:3px; cursor:pointer; }
+.hidden { display:none; }

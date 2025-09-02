@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تطبيق الحجز</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Axios CDN -->
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+<div class="calendar-container">
+  <div class="calendar-header">
+    <button id="prevYear">&laquo;</button>
+    <button id="prevMonth">&lsaquo;</button>
+    <span id="monthYear"></span>
+    <button id="nextMonth">&rsaquo;</button>
+    <button id="nextYear">&raquo;</button>
+  </div>
+  <table class="calendar-table">
+    <thead>
+      <tr>
+        <th>أحد</th><th>اثنين</th><th>ثلاثاء</th><th>أربعاء</th>
+        <th>خميس</th><th>جمعة</th><th>سبت</th>
+      </tr>
+    </thead>
+    <tbody id="calendarBody"></tbody>
+  </table>
+</div>
+
+<!-- الفورم -->
+<div id="panel" class="panel hidden">
+  <form id="form">
+    <label>التاريخ</label>
+    <input id="f_date" name="date" type="text" readonly>
+
+    <label>اسم المستأجر</label>
+    <input id="f_name" name="name" type="text" required>
+
+    <label>رقم الهاتف</label>
+    <input id="f_phone" name="phone" type="tel">
+
+    <label>العربون</label>
+    <input id="f_deposit" name="deposit" type="number" step="0.01" min="0">
+
+    <label>الإجمالي</label>
+    <input id="f_total" name="total" type="number" step="0.01" min="0">
+
+    <label>المأجر المسؤول</label>
+    <select id="f_manager" name="manager" required>
+      <option value="">اختر</option>
+      <option value="اسماعيل">اسماعيل</option>
+      <option value="طه">طه</option>
+    </select>
+
+    <label>استلم المبلغ من</label>
+    <select id="f_received" name="received" required>
+      <option value="">اختر</option>
+      <option value="اسماعيل">اسماعيل</option>
+      <option value="طه">طه</option>
+      <option value="مسعود">مسعود</option>
+    </select>
+
+    <div class="actions">
+      <button id="saveBtn" type="submit" class="primary">حفظ</button>
+      <button id="updateBtn" type="button" class="primary hidden">تعديل</button>
+      <button id="deleteBtn" type="button" class="danger hidden">حذف</button>
+      <button id="closeBtn" type="button" class="muted">إغلاق</button>
+    </div>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
